@@ -1,0 +1,32 @@
+[
+    {
+        "question": "What is the output of print(2 + 3 * 2)?",
+        "options": ["10", "8", "7", "12"],
+        "answer": "8",
+        "category": "basics"
+    },
+    {
+        "question": "Which keyword is used to define a function in Python?",
+        "options": ["func", "def", "function", "define"],
+        "answer": "def",
+        "category": "basics"
+    },
+    {
+        "question": "What data type is the result of 5 / 2 in Python?",
+        "options": ["int", "float", "str", "bool"],
+        "answer": "float",
+        "category": "data types"
+    },
+    {
+        "question": "Which symbol is used for comments in Python?",
+        "options": ["//", "#", "<!-- -->", "/*"],
+        "answer": "#",
+        "category": "basics"
+    },
+    {
+        "question": "Which built-in function returns the length of a list?",
+        "options": ["size()", "length()", "len()", "count()"],
+        "answer": "len()",
+        "category": "data structures"
+    }
+]
